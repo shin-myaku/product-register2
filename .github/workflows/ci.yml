@@ -20,7 +20,7 @@ jobs:
       # docker-compose up --build -d と同等
       - name: Build and start containers
         run: |
-          docker-compose up --build -d
+          docker compose up --build -d
 
       # DB セットアップ（RAILS_ENV=test）
       - name: Prepare database
