@@ -25,10 +25,10 @@ jobs:
       # DB セットアップ（RAILS_ENV=test）
       - name: Prepare database
         run: |
-          docker-compose exec -T web rails db:create RAILS_ENV=test
-          docker-compose exec -T web rails db:migrate RAILS_ENV=test
+          docker compose exec -T web rails db:create RAILS_ENV=test
+          docker compose exec -T web rails db:migrate RAILS_ENV=test
 
       # テスト実行
       - name: Run tests
         run: |
-          docker-compose exec -T web rails test
+          docker compose exec -T web rails test
