@@ -9,3 +9,8 @@ RUN apt-get update && apt-get install -y \
 WORKDIR /product-register
 COPY Gemfile Gemfile.lock /product-register
 RUN bundle install
+
+
+COPY . /product-register
+
+CMD ["bundle", "exec", "puma", "-C", "config/puma.rb"]
