@@ -12,5 +12,7 @@ RUN bundle install
 
 
 COPY . /product-register
+
+RUN SECRET_KEY_BASE_DUMMY=1 bundle exec rails assets:precompile
 # コメント
 CMD ["sh", "-c", "bundle exec rails db:migrate && bundle exec puma -C config/puma.rb"]
