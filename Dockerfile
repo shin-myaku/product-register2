@@ -12,5 +12,5 @@ RUN bundle install
 
 
 COPY . /product-register
-
+# コメント
 CMD ["bundle", "exec", "puma", "-C", "config/puma.rb"]
